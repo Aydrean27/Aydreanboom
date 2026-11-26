@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>REEVA | Collections Centers</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;800&display=swap">
+  <link rel="stylesheet" href="../../CSS/global.css">
+  <link rel="stylesheet" href="../../CSS/navbar.css">
+  <link rel="stylesheet" href="../../CSS/footer.css">
+  <link rel="stylesheet" href="../../CSS/cart.css">
+  <link rel="stylesheet" href="../../CSS/home.css">
+  <link rel="stylesheet" href="../../CSS/collection-center.css">
+  <link rel="stylesheet" href="../../CSS/marketplace.css">
+  <link rel="stylesheet" href="../../CSS/about-reeva.css">
+  <link rel="stylesheet" href="../../CSS/blog.css">
+</head>
+<body data-page="collections">
+<main class="page" id="collections" data-title="Collections Centers">
+  <!-- ====== EL CLOSET ====== -->
+  <section class="closet" id="closet" aria-label="REEVA closet">
+    <img src="../../IMG/shared/logo.png" alt="REEVA" class="closet__logo">
+    <div class="closet__rod" aria-hidden="true"><span></span></div>
+
+    <!-- las prendas se crean solas desde script.js -->
+    <div class="closet__rack" id="rack"></div>
+
+    <!-- etiquetas que cuelgan junto a la prenda abierta -->
+    <div class="tags" id="tags">
+      <button type="button" class="tag tag--blue"><b id="tagType">Top</b></button>
+      <button type="button" class="tag tag--red"><b id="tagMat">Denim</b></button>
+      <button type="button" class="tag tag--cream"><b>1/1</b></button>
+    </div>
+
+    <!-- info de la prenda abierta -->
+    <div class="info" id="info">
+      <h2 class="info__name" id="infoName"></h2>
+      <div class="info__toggle" role="group" aria-label="View">
+        <button type="button" class="on" id="btnFront">FRONT</button>
+        <button type="button" id="btnStory">STORY</button>
+      </div>
+      <p class="info__made" id="infoMade"></p>
+    </div>
+
+    <button type="button" class="closet__arrow closet__arrow--l" id="arrL" aria-label="Previous">&#8249;</button>
+    <button type="button" class="closet__arrow closet__arrow--r" id="arrR" aria-label="Next">&#8250;</button>
+    <button type="button" class="closet__back" id="btnBack">&larr; back to the rack</button>
+
+    <!-- pie del closet -->
+    <div class="closet__foot" id="foot">
+      <p><b id="count">8</b> upcycled pieces from our collection centers · drag the rack · tap a garment to see its story</p>
+    </div>
+  </section>
+
+  <!-- ====== DEBAJO DEL CLOSET ====== -->
+  <section class="below">
+    <div class="wrap below__grid">
+      <div class="below__copy">
+        <span class="eyebrow">Collections Centers</span>
+        <h2 class="h-l">Every hanger here<br>started as a donation.</h2>
+        <p class="lead">This closet shows the kind of pieces our designers make from the clothes people drop at our collection centers: jackets, tops, skirts, dresses and jeans — each one rebuilt by hand.</p>
+        <div class="below__ctas">
+          <a href="#donate" class="btn">Donate your clothes <span class="arr">&rarr;</span></a>
+          <a href="#how" class="btn btn--ghost">How it works</a>
+        </div>
+      </div>
+      <figure class="below__photo"><img src="../../IMG/marketplace/modelo-conjunto.png" alt="Model wearing an upcycled denim top and mini skirt"></figure>
+    </div>
+  </section>
+
+  </main>
+  <script src="../../JS/products.js"></script>
+  <script src="../../JS/components.js"></script>
+  <script src="../../JS/navbar.js"></script>
+  <script src="../../JS/cart.js"></script>
+  <script src="../../JS/animations.js"></script>
+  <script src="../../JS/counters.js"></script>
+  <script src="../../JS/router.js"></script>
+  <script src="../../JS/collection-centers.js"></script>
+  <script src="../../JS/init.js"></script>
+</body>
+</html>

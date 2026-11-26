@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>REEVA | Blog</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;800&display=swap">
+  <link rel="stylesheet" href="../../CSS/global.css">
+  <link rel="stylesheet" href="../../CSS/navbar.css">
+  <link rel="stylesheet" href="../../CSS/footer.css">
+  <link rel="stylesheet" href="../../CSS/cart.css">
+  <link rel="stylesheet" href="../../CSS/home.css">
+  <link rel="stylesheet" href="../../CSS/collection-center.css">
+  <link rel="stylesheet" href="../../CSS/marketplace.css">
+  <link rel="stylesheet" href="../../CSS/about-reeva.css">
+  <link rel="stylesheet" href="../../CSS/blog.css">
+</head>
+<body data-page="blog">
+<main class="page" id="blog" data-title="Blog">
+  <section class="phead phead--blog">
+    <div class="wrap phead__grid">
+      <div>
+        <span class="eyebrow reveal">Stories from the rack</span>
+        <h1 class="h-xxl reveal" data-d="1">The <span class="phead__accent">Blog</span></h1>
+      </div>
+      <p class="lead reveal" data-d="2">Notes on waste, makers, style and the people behind every REEVA piece.</p>
+    </div>
+  </section>
+
+  <section class="blog">
+    <div class="wrap">
+      <article class="feature reveal" id="feature" tabindex="0"></article>
+
+      <div class="toolbar__chips blog__chips" id="bchips"></div>
+      <div class="posts" id="posts"></div>
+
+      <div class="news reveal">
+        <div>
+          <h2 class="h-l">New drops &amp; stories,<br>once a month.</h2>
+          <p class="lead">No spam — just the pieces that are about to land and the people who made them.</p>
+        </div>
+        <form class="join__form" id="nform">
+          <input type="email" required placeholder="your@email.com" aria-label="Email">
+          <button class="btn btn--cream" type="submit">Subscribe <span class="arr">&rarr;</span></button>
+          <p class="dform__msg" id="nmsg" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- lector de artículos -->
+  <div class="reader" id="reader" role="dialog" aria-modal="true" aria-labelledby="rTitle">
+    <div class="reader__bar"><span id="rProgress"></span></div>
+    <button class="icon-btn reader__close" id="rClose" type="button" aria-label="Close article">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <article class="reader__in">
+      <span class="eyebrow" id="rMeta"></span>
+      <h2 id="rTitle"></h2>
+      <div class="reader__img" id="rImg"></div>
+      <div class="reader__body" id="rBody"></div>
+      <button class="btn btn--ghost" id="rNext" type="button">Next story <span class="arr">&rarr;</span></button>
+    </article>
+  </div>
+
+  </main>
+  <script src="../../JS/products.js"></script>
+  <script src="../../JS/components.js"></script>
+  <script src="../../JS/navbar.js"></script>
+  <script src="../../JS/cart.js"></script>
+  <script src="../../JS/animations.js"></script>
+  <script src="../../JS/counters.js"></script>
+  <script src="../../JS/router.js"></script>
+  <script src="../../JS/blog.js"></script>
+  <script src="../../JS/init.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+/* REEVA — estilos separados por sección. No eliminar el orden de carga del HTML. */
+.nav { position: sticky; top: 0; z-index: 500; height: var(--nav-h); background: rgba(247, 230, 203, .86); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px dashed rgba(203, 27, 3, .25); }
+
+.nav__in { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+
+.nav__logo img { height: 58px; width: auto; transition: transform .6s var(--ease); }
+
+.nav__logo:hover img { transform: rotate(-8deg) scale(1.05); }
+
+.nav__links { display: flex; gap: 6px; list-style: none; }
+
+.nav__links a { position: relative; display: block; padding: 10px 16px; border-radius: 999px; font-weight: 800; font-size: 1rem; text-decoration: none; transition: background .25s, color .25s; }
+
+.nav__links a:hover { background: rgba(203, 27, 3, .08); }
+
+.nav__links a.active { background: var(--rojo); color: var(--crema); }
+
+.nav__icons { display: flex; align-items: center; gap: 10px; }
+
+.nav__burger { display: none; }
+
+.mmenu { position: fixed; inset: 0; z-index: 600; background: var(--rojo); color: var(--crema); display: flex; flex-direction: column; justify-content: center; padding: 40px 28px; clip-path: circle(0 at calc(100% - 50px) 42px); transition: clip-path .7s var(--ease); }
+
+.mmenu.open { clip-path: circle(150% at calc(100% - 50px) 42px); }
+
+.mmenu a { font-size: clamp(2.6rem, 11vw, 4rem); font-weight: 800; line-height: 1.15; text-decoration: none; letter-spacing: -.02em; }
+
+.mmenu a.active { text-decoration: underline dashed; text-underline-offset: 8px; }
+
+.mmenu__close { position: absolute; top: 20px; right: 20px; border-color: var(--crema); color: var(--crema); }
+
+@media (max-width: 1000px) {
+  .nav__links { display: none; }
+  .nav__burger { display: grid; }
+}
+
+@media (max-width: 600px) {
+  .nav__logo img { height: 46px; }
+}

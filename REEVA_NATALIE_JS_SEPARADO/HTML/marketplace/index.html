@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>REEVA | Marketplace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;800&display=swap">
+  <link rel="stylesheet" href="../../CSS/global.css">
+  <link rel="stylesheet" href="../../CSS/navbar.css">
+  <link rel="stylesheet" href="../../CSS/footer.css">
+  <link rel="stylesheet" href="../../CSS/cart.css">
+  <link rel="stylesheet" href="../../CSS/home.css">
+  <link rel="stylesheet" href="../../CSS/collection-center.css">
+  <link rel="stylesheet" href="../../CSS/marketplace.css">
+  <link rel="stylesheet" href="../../CSS/about-reeva.css">
+  <link rel="stylesheet" href="../../CSS/blog.css">
+</head>
+<body data-page="marketplace">
+<main class="page" id="marketplace" data-title="Marketplace">
+  <!-- ====== CABECERA ====== -->
+  <section class="phead">
+    <div class="wrap phead__grid">
+      <div>
+        <span class="eyebrow reveal">One of one · Upcycled in Panamá</span>
+        <h1 class="h-xxl reveal" data-d="1">Market<span class="phead__accent">place</span></h1>
+      </div>
+      <div class="phead__side reveal" data-d="2">
+        <p class="lead">Every piece here was a forgotten garment. Now it's a single, unrepeatable design — when it's gone, it's gone.</p>
+        <div class="phead__facts">
+          <span><b id="fCount">17</b> pieces</span>
+          <span>from <b id="fFrom">$38</b></span>
+          <span><b>100%</b> upcycled</span>
+        </div>
+      </div>
+    </div>
+    <div class="phead__strip" aria-hidden="true" id="strip"></div>
+  </section>
+
+  <!-- ====== FILTROS ====== -->
+  <div class="toolbar">
+    <div class="wrap toolbar__in">
+      <div class="toolbar__chips" id="chips" role="tablist" aria-label="Categories"></div>
+      <div class="toolbar__right">
+        <label class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input type="search" id="q" placeholder="Search pieces" aria-label="Search pieces">
+        </label>
+        <select id="sort" class="sort" aria-label="Sort">
+          <option value="featured">Featured</option>
+          <option value="new">New drops first</option>
+          <option value="low">Price: low to high</option>
+          <option value="high">Price: high to low</option>
+        </select>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====== PRENDAS ====== -->
+  <section class="shop">
+    <div class="wrap">
+      <p class="shop__count" id="resCount"></p>
+      <div class="shop__grid" id="grid"></div>
+      <div class="shop__empty" id="empty" hidden>
+        <p class="h-l">Nothing on this rack…</p>
+        <p class="lead">Try another word or category — new drops land every week.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== PROMESA ====== -->
+  <section class="promise">
+    <div class="wrap promise__grid">
+      <article class="promise__item reveal">
+        <span class="promise__icon">✂</span>
+        <h3>Hand-made locally</h3>
+        <p>Cut, patched and sewn by emerging designers in Panamá.</p>
+      </article>
+      <article class="promise__item reveal" data-d="1">
+        <span class="promise__icon">1/1</span>
+        <h3>One of one</h3>
+        <p>No two pieces are the same. Yours will never be repeated.</p>
+      </article>
+      <article class="promise__item reveal" data-d="2">
+        <span class="promise__icon">♻</span>
+        <h3>Zero new fabric</h3>
+        <p>Every piece is made from donated clothes, nothing else.</p>
+      </article>
+      <article class="promise__item reveal" data-d="3">
+        <span class="promise__icon">✦</span>
+        <h3>A story included</h3>
+        <p>Each garment comes with the story of what it used to be.</p>
+      </article>
+    </div>
+  </section>
+
+  </main>
+  <script src="../../JS/products.js"></script>
+  <script src="../../JS/components.js"></script>
+  <script src="../../JS/navbar.js"></script>
+  <script src="../../JS/cart.js"></script>
+  <script src="../../JS/animations.js"></script>
+  <script src="../../JS/counters.js"></script>
+  <script src="../../JS/router.js"></script>
+  <script src="../../JS/marketplace.js"></script>
+  <script src="../../JS/init.js"></script>
+</body>
+</html>

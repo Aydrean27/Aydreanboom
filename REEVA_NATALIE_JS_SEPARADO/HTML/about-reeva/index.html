@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>REEVA | About REEVA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;800&display=swap">
+  <link rel="stylesheet" href="../../CSS/global.css">
+  <link rel="stylesheet" href="../../CSS/navbar.css">
+  <link rel="stylesheet" href="../../CSS/footer.css">
+  <link rel="stylesheet" href="../../CSS/cart.css">
+  <link rel="stylesheet" href="../../CSS/home.css">
+  <link rel="stylesheet" href="../../CSS/collection-center.css">
+  <link rel="stylesheet" href="../../CSS/marketplace.css">
+  <link rel="stylesheet" href="../../CSS/about-reeva.css">
+  <link rel="stylesheet" href="../../CSS/blog.css">
+</head>
+<body data-page="about">
+<main class="page" id="about" data-title="About REEVA">
+  <!-- ====== CABECERA ====== -->
+  <section class="ahero">
+    <div class="wrap ahero__grid">
+      <div class="ahero__copy">
+        <span class="eyebrow reveal">About REEVA</span>
+        <h1 class="h-xxl reveal" data-d="1">We give clothes a <span class="stitch">second</span> story.</h1>
+        <p class="lead reveal" data-d="2">Forgotten clothes in. One-of-one pieces out.</p>
+      </div>
+      <div class="collage" id="collage">
+        <figure class="collage__a"><img src="../../IMG/marketplace/look-cierres.jpg" alt="Model in a top made of zippers"></figure>
+        <figure class="collage__b"><img src="../../IMG/marketplace/look-chaleco.jpg" alt="Model in a denim vest and wide jeans"></figure>
+        <img class="collage__s s1" src="../../IMG/marketplace/etiquetas.png" alt="">
+        <span class="collage__tag">est. Panamá</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== MANIFIESTO ====== -->
+  <section class="manifesto">
+    <div class="wrap">
+      <p class="manifesto__text" id="manifesto">Nothing new is produced. Nothing is wasted. Everything is one of one.</p>
+    </div>
+  </section>
+
+  <!-- ====== DETRÁS DE LAS COSTURAS ====== -->
+  <section class="seams">
+    <div class="wrap">
+      <div class="seams__grid">
+        <figure class="seam reveal"><img src="../../IMG/about/clasificacion.jpg" alt="Donated clothes being sorted"><figcaption><b>01</b> Collect</figcaption></figure>
+        <figure class="seam reveal" data-d="1"><img src="../../IMG/about/taller.jpg" alt="A tailor sewing denim"><figcaption><b>02</b> Transform</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== MISIÓN Y VISIÓN ====== -->
+  <section class="mv">
+    <div class="wrap mv__grid">
+      <article class="mv__card reveal">
+        <span class="eyebrow">Mission</span>
+        <h2>Close the fashion loop in Panamá.</h2>
+      </article>
+      <article class="mv__card mv__card--blue reveal" data-d="1">
+        <span class="eyebrow eyebrow--cream">Vision</span>
+        <h2>A closet where every garment has a past.</h2>
+      </article>
+    </div>
+  </section>
+
+  <!-- ====== VALORES ====== -->
+  <section class="values">
+    <div class="wrap">
+      <div class="vchips">
+        <span class="vchip reveal">♻ Circular first</span>
+        <span class="vchip vchip--blue reveal" data-d="1">✂ Local talent</span>
+        <span class="vchip vchip--cream reveal" data-d="2">◎ Full transparency</span>
+        <span class="vchip reveal" data-d="3">✦ Loud &amp; joyful</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== EQUIPO ====== -->
+  <section class="team">
+    <div class="wrap team__grid">
+      <figure class="team__photo reveal">
+        <img src="../../IMG/about/equipo.jpg" alt="The REEVA team in red hoodies and patchwork jeans">
+      </figure>
+      <div class="team__copy">
+        <span class="eyebrow">The crew</span>
+        <h2 class="h-l reveal">Young, local and a little obsessed with denim.</h2>
+        <div class="team__nums reveal" data-d="1">
+          <div><b><span data-count="500">0</span>+</b><span>designers</span></div>
+          <div><b><span data-count="450">0</span></b><span>pieces</span></div>
+          <div><b><span data-count="12500">0</span></b><span>kg saved</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== DONAR ====== -->
+  <section class="donate" id="donate">
+    <div class="wrap">
+      <div class="donate__head">
+        <span class="eyebrow eyebrow--cream">Donate</span>
+        <h2 class="h-xl reveal">Your old clothes,<br>someone's new favorite.</h2>
+      </div>
+      <div class="donate__grid">
+        <ol class="donate__steps">
+          <li class="reveal"><b>Sort</b> Clothes you haven't worn in a year.</li>
+          <li class="reveal" data-d="1"><b>Wash</b> Clean and dry, in a bag or box.</li>
+          <li class="reveal" data-d="2"><b>Drop off</b> At a REEVA collection center.</li>
+          <li class="donate__note reveal" data-d="3">✓ Denim, cotton, canvas &nbsp; ✕ Underwear, shoes, wet clothes</li>
+        </ol>
+        <form class="dform reveal" data-d="1" id="dform">
+          <h3>Tell us you're coming</h3>
+          <label>Your name <input name="name" required placeholder="Ana Pérez"></label>
+          <label>Email <input name="email" type="email" required placeholder="ana@email.com"></label>
+          <label>How many bags?
+            <select name="bags"><option>1 bag</option><option>2–3 bags</option><option>4 or more</option></select>
+          </label>
+          <button class="btn btn--cream" type="submit">Schedule my donation <span class="arr">&rarr;</span></button>
+          <p class="dform__msg" id="dmsg" role="status"></p>
+          <p class="dform__addr">Calle de la Innovación 123, Ciudad de Panamá</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== DISEÑADORES ====== -->
+  <section class="join" id="join">
+    <div class="wrap join__box reveal">
+      <div>
+        <span class="eyebrow">For designers</span>
+        <h2 class="h-l">Can you turn a jean into a jacket?</h2>
+      </div>
+      <form class="join__form" id="jform">
+        <input type="email" required placeholder="your@email.com" aria-label="Email">
+        <button class="btn" type="submit">Join the network <span class="arr">&rarr;</span></button>
+        <p class="dform__msg" id="jmsg" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  </main>
+  <script src="../../JS/products.js"></script>
+  <script src="../../JS/components.js"></script>
+  <script src="../../JS/navbar.js"></script>
+  <script src="../../JS/cart.js"></script>
+  <script src="../../JS/animations.js"></script>
+  <script src="../../JS/counters.js"></script>
+  <script src="../../JS/router.js"></script>
+  <script src="../../JS/about.js"></script>
+  <script src="../../JS/init.js"></script>
+</body>
+</html>
